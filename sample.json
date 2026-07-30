@@ -1,0 +1,7 @@
+{
+  "try_catch_scopes": true,
+  "retry_policy": true,
+  "run_after": true,
+  "telemetry": true,
+  "service_owner": true
+}
